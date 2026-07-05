@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POTSTORE.ID</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0B1020; --glass:rgba(255,255,255,0.05); --purple:#A855F7; --cyan:#22D3EE; --text:#F8FAFC; --muted:#94A3B8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Outfit', sans-serif; }
+  body { background: radial-gradient(circle at 20% 20%, #1E293B, var(--bg)); color: var(--text); padding: 20px 15px 60px 15px; }
+  .container { max-width: 650px; margin: 0 auto; }
+  
+  .glass { background: var(--glass); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; }
+
+  .hero { padding: 25px; text-align: center; margin-bottom: 20px; }
+  .hero h1 { font-size: 2rem; font-weight: 800; background: linear-gradient(90deg, var(--purple), var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero p { color: var(--muted); margin-top: 5px; }
+  .timer { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+  .timer div { background: var(--glass); padding: 6px 10px; border-radius: 10px; font-weight: 700; font-size: 0.9rem; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  .prod { padding: 12px; transition: 0.3s; position: relative; overflow: hidden; }
+  .prod:hover { transform: translateY(-5px); border-color: var(--purple); }
+  .badge { position: absolute; top: 15px; left: 15px; background: #EF4444; color: white; font-size: 0.7rem; font-weight: 800; padding: 4px 8px; border-radius: 99px; }
+  .prod img { width: 100%; height: 140px; object-fit: cover; border-radius: 16px; background: #1E293B; }
+  .prod h3 { font-size: 0.95rem; margin: 10px 0 4px; line-height: 1.3; }
+  .price { font-weight: 800; font-size: 1.1rem; color: var(--cyan); }
+  .price del { color: var(--muted); font-size: 0.8rem; margin-left: 5px; font-weight: 600; }
+  .stars { color: #FBBF24; font-size: 0.8rem; margin: 5px 0; }
+  .btn { display: block; text-align: center; margin-top: 10px; padding: 12px; background: linear-gradient(90deg, var(--purple), var(--cyan)); color: #000; font-weight: 800; text-decoration: none; border-radius: 12px; font-size: 0.9rem; }
+
+  #loginPage { display: flex; justify-content: center; align-items: center; min-height: 90vh; }
+  .login-box { width: 100%; max-width: 380px; padding: 35px; }
+  .login-box input { width: 100%; padding: 14px; margin: 10px 0; background: rgba(0,0,0,0.3); border: 1px solid #333; border-radius: 12px; color: white; }
+  .login-box button { width: 100%; padding: 15px; margin-top: 10px; border: none; border-radius: 12px; font-weight: 800; background: linear-gradient(90deg, var(--purple), var(--cyan)); color: #000; }
+  #catalogPage { display: none; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HALAMAN 1: LOGIN -->
+  <div id="loginPage">
+    <div class="login-box glass">
+      <h1 style="text-align:center; margin-bottom:20px;">⚡ POTS STORE ID</h1>
+      <p style="text-align:center; color:var(--muted); margin-bottom:20px;">silah kan login ke menu harga</p>
+       <input id="nama" placeholder="Nama Kamu" required>
+      <input id="kode" type="1" placeholder="pasword bebas" required>
+      <button onclick="masuk()">MASUK TOKO →</button>
+    </div>
+  </div>
+
+  <!-- HALAMAN 2: KATALOG 8 PRODUK -->
+  <div id="catalogPage">
+    <div class="hero glass">
+      <h1>LIST SUNTIK FOLLOWERS</h1>
+      <p>FOLLOWERS INSTAGRAM</p>
+      <div class="timer">
+        <div>online</div>
+        <div>24</div>
+        <div>jam</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- ========== 8 PRODUK START ========== -->
+      
+      <div class="prod glass">
+        <span class="badge">-70%</span>
+        <img src="asep saepuloh.jpeg">
+        <h3>200 followers</h3>
+        <div class="stars">GARANSI 100%</div>
+        <div class="price">Rp 13.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Headset%20Gaming%20RGB" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <div class="prod glass">
+        <img src="asep saepuloh.jpeg">
+        <h3>300 followers</h3>
+        <div class="stars">GARANSI 100% </div>
+        <div class="price">Rp 15.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Keyboard%20Mechanical" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <div class="prod glass">
+        <span class="badge">BEST</span>
+        <img src="asep saepuloh.jpeg">
+        <h3>400 followers</h3>
+        <div class="stars">GARANSI 100% </div>
+        <div class="price">Rp 17.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Mouse%20Wireless%20Pro" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <div class="prod glass">
+        <img src="asep saepuloh.jpeg">
+        <h3>500 followers</h3>
+        <div class="stars">GARANSI 100%</div>
+        <div class="price">Rp 20.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Earphone%20TWS%20Bass" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+     <div class="prod glass">
+        <img src="asep saepuloh.jpeg">
+        <h3>600 followers</h3>
+        <div class="stars">GARANSI 100%</div>
+        <div class="price">Rp 23.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Earphone%20TWS%20Bass" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <div class="prod glass">
+        <span class="badge">SOLD 50+</span>
+        <img src="asep saepuloh.jpeg">
+        <h3>800 followers</h3>
+        <div class="stars">GARANSI 100%</div>
+        <div class="price">Rp 25.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Stand%20HP" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <div class="prod glass">
+        <img src="asep saepuloh.jpeg">
+        <h3>900 followers</h3>
+        <div class="stars">GARANSI 100%</div>
+        <div class="price">Rp 28.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Kabel%20Fast%20120W" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <div class="prod glass">
+        <img src="asep saepuloh.jpeg">
+        <h3>1000 followers</h3>
+        <div class="stars">GARANSI 100%</div>
+        <div class="price">Rp 38.000</div>
+        <a href="https://wa.me/6283113362599?text=Halo%20min%20mau%20order%20Powerbank%2020000mAh" target="_blank" class="btn">BUY NOW</a>
+      </div>
+
+      <!-- ========== 8 PRODUK END ========== -->
+    </div>
+    
+    <div style="text-align:center; margin-top:30px;">
+      <a href="#" onclick="keluar()" style="color:var(--muted); font-size:0.9rem; text-decoration:none; border:1px solid #333; padding:8px 20px; border-radius:99px;">← Keluar</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function masuk(){
+  if(document.getElementById('nama').value != '' && document.getElementById('kode').value != ''){
+    localStorage.setItem('user', document.getElementById('nama').value);
+    document.getElementById('loginPage').style.display = 'none';
+    document.getElementById('catalogPage').style.display = 'block';
+  }else{ alert('Isi Nama & Kode dulu'); }
+}
+function keluar(){
+  localStorage.removeItem('user');
+  location.reload();
+}
+</script>
+</body>
+</html>
